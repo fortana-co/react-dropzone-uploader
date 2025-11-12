@@ -127,7 +127,7 @@ export interface ILayoutProps {
   previews: React.ReactNode[] | null
   submitButton: React.ReactNode
   dropzoneProps: {
-    ref: React.RefObject<HTMLDivElement>
+    ref: React.RefObject<HTMLDivElement|null>
     className: string
     style?: React.CSSProperties
     onDragEnter(event: React.DragEvent<HTMLElement>): void
@@ -240,7 +240,7 @@ class Dropzone extends React.Component<IDropzoneProps, { active: boolean; dragge
   static defaultProps: IDropzoneProps
   protected files: IFileWithMeta[]
   protected mounted: boolean
-  protected dropzone: React.RefObject<HTMLDivElement>
+  protected dropzone: React.RefObject<HTMLDivElement|null>
   protected dragTimeoutId?: number
 
   constructor(props: IDropzoneProps) {
