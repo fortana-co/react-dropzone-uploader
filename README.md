@@ -4,8 +4,9 @@
 [![NPM](https://img.shields.io/npm/v/react-dropzone-uploader.svg)](https://www.npmjs.com/package/react-dropzone-uploader)
 [![npm bundle size (minified + gzip)](https://img.shields.io/bundlephobia/minzip/react-dropzone-uploader.svg)](https://www.npmjs.com/package/react-dropzone-uploader)
 
-React Dropzone Uploader is a customizable file dropzone and uploader for React.
+**NOTE**: Original author: Kyle Bebak. This project was forked to implemented necessary module updates as needed.
 
+React Dropzone Uploader is a customizable file dropzone and uploader for React.
 
 ## Features
 - Detailed file metadata and previews, especially for image, video and audio files
